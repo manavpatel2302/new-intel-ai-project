@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+trimesh[easy]
+plotly
+scikit-learn
+reportlab
